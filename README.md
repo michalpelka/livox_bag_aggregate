@@ -20,6 +20,7 @@ docker build -t livox_bag_aggregate_noetic .
 cd ~/hdmapping-benchmark/livox_bag_aggregate
 chmod +x livox_bag.sh 
 mkdir -p ~/hdmapping-benchmark/data
+cd ~/hdmapping-benchmark/data
 cp <downlad_folder>/reg-1.bag .
 ./livox_bag.sh reg-1.bag .
 ```
