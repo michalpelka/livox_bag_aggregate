@@ -1,3 +1,4 @@
+#!/bin/sh
 DATASET_HOST_PATH="$1"
 BAG_OUTPUT_HOST="$2"
 

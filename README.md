@@ -1,4 +1,9 @@
-# ros1 converter CustomMsg to PointCloud2
+# ROS 1 converter CustomMsg to PointCloud2
+
+# Prerequisites
+Your system need to have [Docker](https://www.docker.com/) installed.
+Follow installation instruction for Linux / MacOS [here](https://docs.docker.com/engine/install/).
+For Windows users, [Docker on WSL](https://docs.docker.com/desktop/features/wsl/) is recommended.
 
 # Simlified instruction
 
@@ -18,7 +23,6 @@ docker build -t livox_bag_aggregate_noetic .
 ## Step 3 (run docker)
 ```shell
 cd ~/hdmapping-benchmark/livox_bag_aggregate
-chmod +x livox_bag.sh 
 mkdir -p ~/hdmapping-benchmark/data
 cd ~/hdmapping-benchmark/data
 cp <download_folder>/reg-1.bag .
