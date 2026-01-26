@@ -28,5 +28,5 @@ cp <downlad_folder>/reg-1.bag .
 ## Step 4 (expected outcome)
 'reg-1.bag-pc.bag' file should appear in '~/hdmapping-benchmark/data' folder
 
-## Contact
+## Contact email
 januszbedkowski@gmail.com
