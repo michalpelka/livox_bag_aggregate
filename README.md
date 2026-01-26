@@ -21,7 +21,7 @@ cd ~/hdmapping-benchmark/livox_bag_aggregate
 chmod +x livox_bag.sh 
 mkdir -p ~/hdmapping-benchmark/data
 cd ~/hdmapping-benchmark/data
-cp <downlad_folder>/reg-1.bag .
+cp <download_folder>/reg-1.bag .
 ~/hdmapping-benchmark/livox_bag_aggregate/livox_bag.sh reg-1.bag .
 ```
 
