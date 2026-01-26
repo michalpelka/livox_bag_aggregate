@@ -19,11 +19,13 @@ docker build -t livox_bag_aggregate_noetic .
 ```shell
 cd ~/hdmapping-benchmark/livox_bag_aggregate
 chmod +x livox_bag.sh 
-./livox_bag.sh <input_bag> <output_folder>
+mkdir -p ~/hdmapping-benchmark/data
+cp <downlad_folder>/reg-1.bag .
+./livox_bag.sh reg-1.bag .
 ```
 
 ## Step 4 (expected outcome)
-'reg-1.bag-pc.bag' file should appear in <output_folder>
+'reg-1.bag-pc.bag' file should appear in '~/hdmapping-benchmark/data' folder
 
 # Intended use
 
